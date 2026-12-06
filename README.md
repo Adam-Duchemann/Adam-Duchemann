@@ -23,5 +23,3 @@ Also building <a href="https://www.vidspawn.app/">Vidspawn</a> to make screen re
 <a href="https://github.com/Adam-Duchemann/agent-model-routing">agent-model-routing</a> matches Claude Code tasks to models. On my six-task benchmark, routing cut the bill by 59% with the same score.
 
 <a href="https://github.com/Adam-Duchemann/unicorntail">unicorntail</a> gives coding agents a short set of rules for choosing the smallest change that works.
-
-![A snake moves through my GitHub contributions](assets/snake.svg)
