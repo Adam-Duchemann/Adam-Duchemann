@@ -1,0 +1,34 @@
+name: Refresh contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-contribution-snake
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the public contribution calendar
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: Adam-Duchemann
+          outputs: |
+            dist/snake.svg?color_snake=%23e89a56&color_dots=%23232b34,%235b493a,%23926039,%23bd783d,%23e6a063
+      - name: Save the updated illustration
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/snake.svg
+          endpoint="repos/$GITHUB_REPOSITORY/contents/assets/snake.svg"
+          existing=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/main?recursive=1" --jq '.tree[] | select(.path == "assets/snake.svg") | .sha')
+          if [[ "$(git hash-object dist/snake.svg)" == "$existing" ]]; then exit 0; fi
+          args=()
+          if [[ -n "$existing" ]]; then args+=(-f "sha=$existing"); fi
+          base64 -w0 dist/snake.svg > "$RUNNER_TEMP/snake.base64"
+          gh api --silent -X PUT "$endpoint" -f branch=main -f message="Refresh contribution snake" -F "content=@$RUNNER_TEMP/snake.base64" "${args[@]}"
