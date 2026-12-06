@@ -1,34 +1,27 @@
-<h1 align="center">Hi, I'm Adam Duchemann 👋</h1>
+[![Adam Duchemann. From business problems to software people use.](assets/banner.png)](https://adamdch.com)
 
-<p align="center">
-  <b>Founder &amp; full-stack builder</b> — I ship products end to end,<br/>
-  from the mobile app to the backend to the AI tooling behind them.
-</p>
+I’m a product owner and AI builder in Lisbon. I’ve led more than 60 software implementations. These days I build tools that help people finish paperwork, pick up where an AI session left off, and share photos with the people who were there.
 
----
+<a href="https://adamdch.com/portfolio/"><img src="assets/portfolio.svg" alt="Explore my portfolio ↗"></a> <a href="https://adamdch.com/discuss-a-project/"><img src="assets/discuss.svg" alt="Discuss a project ↗"></a> <a href="https://www.linkedin.com/in/adam-duchemann/"><img src="assets/linkedin.svg" alt="LinkedIn ↗"></a>
 
-### 🚀 What I'm building
+## Selected products
 
-🟣 **[memrly](https://memrly.com)** — a private memory-keeping app for capturing, organizing, and reliving photos and moments with the people who matter. Built end to end: React Native app, Supabase backend, native media pipeline, and the full deploy chain. Live on iOS &amp; Android.
+<table><tr><td width="33%" valign="top"><a href="https://docspawn.com"><img src="assets/docspawn.png" alt="Docspawn PDF template editor"></a><br><strong><a href="https://docspawn.com">Docspawn ↗</a></strong><br>Turn a PDF into a form a field team can fill out on a phone. I led product and design through our first paying customers.</td><td width="33%" valign="top"><a href="https://supabrain.io"><img src="assets/supabrain.png" alt="Supabrain saved sessions"></a><br><strong><a href="https://supabrain.io">Supabrain ↗</a></strong><br>Give an AI agent a memory it can search next session. I built the desktop app and its MCP connection to local storage.</td><td width="33%" valign="top"><a href="https://memrly.com"><img src="assets/memrly.png" alt="memrly shared album on iPhone"></a><br><strong><a href="https://memrly.com">memrly ↗</a></strong><br>A private album for everyone’s photos from the same event. I built the app for iOS and Android.</td></tr></table>
 
-Alongside it, a stack of internal tooling — AI memory systems for coding agents, growth &amp; ASO dashboards, and the developer infrastructure that keeps everything shipping.
+Also building <a href="https://www.vidspawn.app/">Vidspawn</a> to make screen recordings searchable on a Mac.
 
-### 🛠️ How I build
+<img src="assets/typescript.svg" alt="▸ TypeScript"> <img src="assets/rust.svg" alt="▸ Rust"> <img src="assets/react-native.svg" alt="▸ React Native"> <img src="assets/tauri.svg" alt="▸ Tauri"> <img src="assets/supabase.svg" alt="▸ Supabase">
 
-```text
-Mobile      React Native · Expo · NativeWind
-Backend     Supabase · Postgres · Edge Functions
-Systems     Rust · Tauri · MCP
-Languages   TypeScript · Rust · Python
-```
+## Languages across my repositories
 
-Mostly solo, mostly shipped. I like owning the whole thing — design, data model, native code, deploy pipeline — and making it feel effortless to the person on the other end.
+<img src="assets/languages.svg" width="440" alt="Python 36.1%, TypeScript 32.0%, JavaScript 12.5%, HTML 6.5%, Rust 5.0%, Other 8.0%"><br><small>Public and private repositories · Share of code by bytes · 6 Dec 2026</small>
 
-### 📊 GitHub
+## Open source
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adam-Duchemann&show_icons=true&count_private=true&hide=stars&theme=tokyonight" alt="Adam's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Adam-Duchemann&theme=tokyonight" alt="GitHub streak" />
-</p>
+<a href="https://github.com/Adam-Duchemann/veracut">veracut</a> lets an agent edit in Premiere Pro and read the clip back to verify a speed change.
 
-<sub>Most of my work lives in private repos — the stats above include private contributions.</sub>
+<a href="https://github.com/Adam-Duchemann/agent-model-routing">agent-model-routing</a> matches Claude Code tasks to models. On my six-task benchmark, routing cut the bill by 59% with the same score.
+
+<a href="https://github.com/Adam-Duchemann/unicorntail">unicorntail</a> gives coding agents a short set of rules for choosing the smallest change that works.
+
+![A snake moves through my GitHub contributions](assets/snake.svg)
